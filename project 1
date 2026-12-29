@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>II BSC IT - Timetable</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #f3e8ff, #dcfce7);
+    color: #172554;
+}
+
+.heading {
+    text-align: center;
+    padding: 25px;
+    background: linear-gradient(120deg, #172554, #4338ca, #7c3aed);
+    color: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px #64748b;
+}
+
+.heading h1 {
+    font-size: 27px;
+    margin: 8px;
+}
+
+.heading h2 {
+    color: #fde68a;
+    margin: 10px;
+}
+
+.name {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 30px;
+    background: #facc15;
+    color: #172554;
+    border-radius: 30px;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.details {
+    margin-top: 15px;
+    line-height: 1.8;
+    font-weight: bold;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #94a3b8;
+}
+
+table {
+    width: 100%;
+    min-width: 1250px;
+    border-collapse: collapse;
+    background: white;
+    text-align: center;
+}
+
+th, td {
+    border: 2px solid #cbd5e1;
+    padding: 15px 10px;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+th {
+    background: #172554;
+    color: white;
+}
+
+.day {
+    background: #6366f1;
+    color: white;
+    font-weight: bold;
+}
+
+.timing-row td {
+    background: #e0e7ff;
+    color: #312e81;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.os { background: #bfdbfe; }
+.tamil { background: #fef3c7; }
+.english { background: #bbf7d0; }
+.web { background: #ddd6fe; }
+.linux { background: #d9f99d; }
+.iot { background: #fed7aa; }
+.vac { background: #f5d0fe; }
+.lab { background: #a5f3fc; }
+
+.break {
+    background: #fb923c !important;
+    color: white !important;
+    font-weight: bold;
+}
+
+.lunch {
+    background: #0891b2 !important;
+    color: white !important;
+    font-weight: bold;
+}
+
+.nap {
+    background: #65a30d !important;
+    color: white !important;
+    font-weight: bold;
+}
+
+.definitions {
+    background: white;
+    padding: 22px;
+    margin-top: 30px;
+    border-radius: 18px;
+    border: 3px solid #6366f1;
+    box-shadow: 0 5px 15px #94a3b8;
+}
+
+.subject-heading {
+    text-align: center;
+    background: #312e81;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.definitions li {
+    padding: 9px;
+    line-height: 1.6;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 25px;
+    padding: 20px;
+    background: #172554;
+    color: white;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .heading h1 {
+        font-size: 21px;
+    }
+
+    .name {
+        font-size: 19px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="heading">
+
+<h1>SASURIE COLLEGE OF ARTS &amp; SCIENCE</h1>
+
+<h2>VIJAYAMANGALAM, TIRUPUR</h2>
+
+<hr>
+
+<h2>CLASS TIME TABLE</h2>
+
+<h2>II BSC IT</h2>
+
+<div class="name">HARINIMUTHU</div>
+
+<div class="details">
+Batch : 2025 - 2028<br>
+Academic Year : 2026 - 2027
+</div>
+
+</div>
+
+<div class="table-container">
+
+<table>
+
+<tr>
+<th>DAY</th>
+<th>HOUR 1</th>
+<th>HOUR 2</th>
+<th class="break">BREAK</th>
+<th>HOUR 3</th>
+<th>HOUR 4</th>
+<th class="lunch">LUNCH</th>
+<th>HOUR 5</th>
+<th class="nap">POWER NAP</th>
+<th>HOUR 6</th>
+<th class="break">BREAK</th>
+<th>HOUR 7</th>
+</tr>
+
+<tr class="timing-row">
+<th>TIMING</th>
+<td>9:00 - 9:45 AM</td>
+<td>9:45 - 10:30 AM</td>
+<td class="break">10:30 - 10:45 AM</td>
+<td>10:45 - 11:30 AM</td>
+<td>11:30 - 12:15 PM</td>
+<td class="lunch">12:15 - 1:15 PM</td>
+<td>1:15 - 2:00 PM</td>
+<td class="nap">2:00 - 2:15 PM</td>
+<td>2:15 - 3:00 PM</td>
+<td class="break">3:00 - 3:15 PM</td>
+<td>3:15 - 4:00 PM</td>
+</tr>
+
+<tr>
+<th class="day">MONDAY</th>
+<td class="os">OS</td>
+<td class="tamil">TAMIL</td>
+<td class="break" rowspan="5">REFRESHMENT<br>BREAK</td>
+<td class="english">ENGLISH</td>
+<td class="web">WEB</td>
+<td class="lunch" rowspan="5">LUNCH<br>TIME</td>
+<td class="linux">LINUX</td>
+<td class="nap" rowspan="5">RELAXATION<br>TIME</td>
+<td class="iot">IOT</td>
+<td class="break" rowspan="5">REFRESHMENT<br>BREAK</td>
+<td class="vac">VAC</td>
+</tr>
+
+<tr>
+<th class="day">TUESDAY</th>
+<td class="tamil">TAMIL</td>
+<td class="os">OS</td>
+<td class="english">ENGLISH</td>
+<td class="lab">WEB-LAB</td>
+<td class="lab">WEB-LAB</td>
+<td class="lab">WEB-LAB</td>
+<td class="vac">VAC</td>
+</tr>
+
+<tr>
+<th class="day">WEDNESDAY</th>
+<td class="lab">LINUX-LAB</td>
+<td class="lab">LINUX-LAB</td>
+<td class="linux">LINUX</td>
+<td class="iot">IOT</td>
+<td class="tamil">TAMIL</td>
+<td class="iot">IOT</td>
+<td class="vac">VAC</td>
+</tr>
+
+<tr>
+<th class="day">THURSDAY</th>
+<td class="os">OS</td>
+<td class="linux">LINUX</td>
+<td class="iot">IOT</td>
+<td class="linux">LINUX</td>
+<td class="english">ENGLISH</td>
+<td class="tamil">TAMIL</td>
+<td class="vac">VAC</td>
+</tr>
+
+<tr>
+<th class="day">FRIDAY</th>
+<td class="english">ENGLISH</td>
+<td class="os">OS</td>
+<td class="tamil">TAMIL</td>
+<td class="linux">LINUX</td>
+<td class="iot">IOT</td>
+<td class="tamil">TAMIL</td>
+<td class="vac">VAC</td>
+</tr>
+
+</table>
+</div>
+
+<div class="definitions">
+
+<h2 class="subject-heading">
+SUBJECT ABBREVIATIONS &amp; DEFINITIONS
+</h2>
+
+<ol>
+
+<li>
+<b>OS - Operating System</b><br>
+System software that manages computer hardware and software resources.<br>
+<b>Staff:</b> Mr. Arunraj Sir
+</li>
+
+<li>
+<b>IOT - Internet of Things</b><br>
+A network of physical devices connected to the internet to exchange data.<br>
+<b>Staff:</b> Mrs. Abirami Mam
+</li>
+
+<li>
+<b>WEB - Web Application Development</b><br>
+The process of creating websites and web applications.<br>
+<b>Staff:</b> Mr. Jagadeesan Sir
+</li>
+
+<li>
+<b>WEB-LAB - Web Application Development Lab</b><br>
+Practical sessions for website development.<br>
+<b>Staff:</b> Mr. Jagadeesan Sir
+</li>
+
+<li>
+<b>LINUX - Linux</b><br>
+An open-source operating system.<br>
+<b>Staff:</b> Mr. Arunraj Sir
+</li>
+
+<li>
+<b>LINUX-LAB - Linux and Shell Programming Lab</b><br>
+Practical sessions for Linux commands and shell scripts.<br>
+<b>Staff:</b> Mr. Arunraj Sir
+</li>
+
+<li>
+<b>TAMIL</b><br>
+Tamil Language.<br>
+<b>Staff:</b> Mrs. Latha Mam
+</li>
+
+<li>
+<b>ENGLISH</b><br>
+English Language.<br>
+<b>Staff:</b> Mrs. Krishnapriya Mam
+</li>
+
+<li>
+<b>VAC - Value Added Course</b><br>
+A course providing additional knowledge and practical skills.
+</li>
+
+</ol>
+</div>
+
+<div class="footer">
+SASURIE COLLEGE OF ARTS &amp; SCIENCE
+<br><br>
+HARINIMUTHU | II BSC IT
+<br>
+2026 - 2027
+</div>
+
+</body>
+</html>
